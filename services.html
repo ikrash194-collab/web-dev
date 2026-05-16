@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+    body{
+        background-color: rgb(8, 8, 8);
+    }
+    .services{
+        height: 400px;
+      
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 100px;
+      
+    }
+    .services div{
+        height: 80%;
+        width: 20%;
+        border: 1px solid white;
+        margin: 10px;
+        border-radius: 10px;background-color: rgb(0, 5, 0);
+        box-shadow: 0 0 20px rgb(2, 32, 2);
+        margin: 20px;
+    }
+     nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 30px;
+       margin: 10px;
+       padding: 10px;
+        text-align: center;
+        flex-wrap: wrap;
+        
+
+    }
+    
+    nav a {
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        transition: 0.3s;
+        
+    }
+    nav a:hover{
+        color:  #1aaa28;
+        background-color:  #1aaa28;
+        color: white;
+        margin: 10px;
+        padding: 10px;
+        border-radius: 20px;
+       
+    }
+    
+    h1{
+        color: white;
+        text-align: center;
+        margin-top: 50px;
+
+    }
+    p{
+        color: white;
+        text-align: center;
+        font-size: 20px;
+        text-shadow: 10px #1aaa28;
+    
+    }
+  
+    .travel {
+        font-family: cursive;
+        color: #1aaa28;
+        font-size: 22px;
+
+    }
+    .icc{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        flex-wrap:nowrap;
+        transition: 2s;
+       
+    
+      
+        
+        
+    }
+    .icc:hover{
+        transform: scale(1.1);
+    }
+    .ic{
+        color: #1aaa28;
+        font-size: 50px;
+        margin: 20px;
+        
+        
+       
+        
+    }
+    .icc h3{
+        color: white;
+        text-align: center;
+
+    }
+    .icc p{
+        color: white;
+    }
+    .icc button{
+        border: none;
+        background-color: black;
+        color:  #1aaa28;
+        border-radius: 10px;
+        box-shadow: 0 0 10px  #1aaa28;
+        margin: 5px;
+        padding: 10px;
+    }
+   
+        
+    .btn-nope {
+        display: inline-block;
+        padding: 10px;
+     
+        background-color:black ;
+        color: white;
+        text-decoration: none;
+        border-radius: 40px;
+        font-size: 22px;
+        font-weight: bold;
+        box-shadow: 0px 0px 10px  #1aaa28;
+        opacity: 0.9;
+    }
+  
+</style>
+<body>
+     <nav>
+            <div class="travel">Travelora</div>
+            <div> <a href="web-dev.html">Home</a></div>
+            <div><a href="">Services</a></div>
+          
+          
+            <div><a href="contact-us.html">Contact</a></div>
+              <div><a href="">About us</a></div>
+            <a href="booktrip.html" class="btn-nope">Book now</a>
+        </nav>
+        <h1>Our Services</h1>
+        <p>We provide the best services to our travelors.</p>
+        <div class="services">
+            <div class="icc"><i class="fa-solid fa-plane-departure ic"></i>
+                <h3>Flight Booking</h3>
+                <p>We offer the best flight booking at affordable prices.</p>
+                <button>Read More</button>
+                  
+            </div>
+        
+           
+            <div class="icc"><i class="fa-solid fa-hotel ic"></i>
+            <h3>Hotel Booking</h3>
+              <p>Comfortable hotels with the bet hospitality.</p>
+              <button>Read More</button>
+        </div>
+          
+            <div class="icc"><i class="fa-solid fa-camera ic"></i>
+            <h3>Photography</h3>
+            <p>Capture your best moment with our professional team.</p>
+             <button>Read More</button>
+        </div>
+            <div class="icc"><i class="fa-solid fa-car ic"></i>
+            <h3>Transport</h3>
+        <p>We provide safe and comfortable transport facility.</p>
+        <button>Read More</button>
+        </div>
+        </div>
+</body>
+</html>
